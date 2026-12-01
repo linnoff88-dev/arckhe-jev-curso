@@ -21,7 +21,7 @@ El error con confidence 0,97 permanece aceptado en ambos casos. Aumentar el umbr
 
 ## Integración con la aplicación
 
-[Diez casos completos](dez-casos.json) contienen estado, preguntas, criterios, respuesta simulada y comentario. El [laboratorio web](https://linnoff88-dev.github.io/arckhe-/app/) permite explorar los mismos casos.
+[Diez casos completos](dez-casos.json) contienen estado, preguntas, criterios, respuesta simulada y comentario. El [laboratorio web](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/) permite explorar los mismos casos.
 
 ## Entrega final
 

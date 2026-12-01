@@ -2,9 +2,9 @@
 
 **v1.5.0** · Original Portuguese course: **3 tracks, 12 modules, 36 lessons, and 12 labs**.
 
-[Open HTML course v2](https://linnoff88-dev.github.io/arckhe-/). Progress, questions, notes, appearance, exercises, and your personal roadmap with local export. Lessons are also available in Markdown. No received data for analysis is published.
+[Open HTML course v2](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/). Progress, questions, notes, appearance, exercises, and your personal roadmap with local export. Lessons are also available in Markdown. No received data for analysis is published.
 
-[Application and guide](https://linnoff88-dev.github.io/arckhe-/guia/) · [Lab of 20 cases](https://linnoff88-dev.github.io/arckhe-/app/)
+[Application and guide](https://linnoff88-dev.github.io/arckhe-jev-curso/guia/) · [Lab of 20 cases](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/)
 
 ## Start here
 

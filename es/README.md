@@ -2,9 +2,9 @@
 
 **v1.5.0** · Curso autoral en portugués: **3 trilhas, 12 módulos, 36 clases y 12 laboratorios**.
 
-[Abrir el curso HTML v2](https://linnoff88-dev.github.io/arckhe-/). Progreso, dudas, anotaciones, apariencia, ejercicios y guion personal con exportación local. Las clases también siguen disponibles en Markdown. Ningún dato recibido para análisis se publica.
+[Abrir el curso HTML v2](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/). Progreso, dudas, anotaciones, apariencia, ejercicios y guion personal con exportación local. Las clases también siguen disponibles en Markdown. Ningún dato recibido para análisis se publica.
 
-[Aplicación y guía](https://linnoff88-dev.github.io/arckhe-/guia/) · [Laboratorio de 20 casos](https://linnoff88-dev.github.io/arckhe-/app/)
+[Aplicación y guía](https://linnoff88-dev.github.io/arckhe-jev-curso/guia/) · [Laboratorio de 20 casos](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/)
 
 ## Empieza por aquí
 

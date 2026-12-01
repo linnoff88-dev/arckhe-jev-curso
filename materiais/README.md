@@ -21,7 +21,7 @@ O erro com confidence 0,97 permanece aceito nos dois. Aumentar o limiar nêo eli
 
 ## Integraçêo com a aplicaçêo
 
-[Dez casos completos](dez-casos.json) contêm estado, perguntas, critérios, resposta simulada e comentário. O [laboratório web](https://linnoff88-dev.github.io/arckhe-/app/) permite explorar os mesmos casos.
+[Dez casos completos](dez-casos.json) contêm estado, perguntas, critérios, resposta simulada e comentário. O [laboratório web](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/) permite explorar os mesmos casos.
 
 ## Entrega final
 

@@ -21,7 +21,7 @@ The error with confidence 0,97 remains accepted in both. Raising the threshold d
 
 ## Integration with the application
 
-[Ten complete cases](dez-casos.json) include state, questions, criteria, a simulated answer, and a comment. The [web lab](https://linnoff88-dev.github.io/arckhe-/app/) lets you explore the same cases.
+[Ten complete cases](dez-casos.json) include state, questions, criteria, a simulated answer, and a comment. The [web lab](https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/) lets you explore the same cases.
 
 ## Final delivery
 

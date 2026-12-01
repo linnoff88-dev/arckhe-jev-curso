@@ -37,7 +37,7 @@ def page(dest,title,body,track=None):
     html=f'''<!doctype html><html lang="pt-BR" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{head}
 <title>{e(title)} · Jev na prática</title><meta name="ARCKHÉ-course" content="jev-curso"><meta name="description" content="Curso Jev: 36 aulas, exemplos resolvidos e prática guiada. Decisões estruturadas com avaliaçêo e limites explícitos."><link rel="stylesheet" href="{rel}assets/course.css"></head><body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a><header><nav aria-label="Navegaçêo principal"><a class="brand" href="{rel}index.html"><b>◈</b> ARCKHÉ AI</a>{nav}<button data-ARCKHÉ-cycle="theme" aria-label="Alternar tema">◐ Tema</button><button data-ARCKHÉ-journey-open>Minha jornada <span data-ARCKHÉ-journey-badge></span></button></nav></header>
-<main id="conteudo">{body}</main><footer><a href="{rel}index.html">Jev na prática</a> · v1.5.0 · <a href="https://ARCKHÉ AI">Portal</a> · <a href="https://linnoff88-dev.github.io/arckhe-/guia/">Projeto e pacotes</a> · <a href="https://docs.typesafe.ai/models">Modelos oficiais</a><p>Exemplos educacionais. Progresso e anotações ficam neste navegador; exporte sua jornada para guardar uma cópia. Nenhuma atividade chama API.</p></footer>
+<main id="conteudo">{body}</main><footer><a href="{rel}index.html">Jev na prática</a> · v1.5.0 · <a href="https://ARCKHÉ AI">Portal</a> · <a href="https://linnoff88-dev.github.io/arckhe-jev-curso/guia/">Projeto e pacotes</a> · <a href="https://docs.typesafe.ai/models">Modelos oficiais</a><p>Exemplos educacionais. Progresso e anotações ficam neste navegador; exporte sua jornada para guardar uma cópia. Nenhuma atividade chama API.</p></footer>
 <script type="application/json" data-ARCKHÉ-manifest>{json.dumps(manifest,ensure_ascii=False)}</script><script src="{rel}assets/learn.js"></script><script src="{rel}assets/course.js"></script></body></html>'''
     p=R/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(html)
 
@@ -79,7 +79,7 @@ for m in modules:
     qid=f'modulo-{mid}#check';check=checks[m['number']-1]
     body+=f'<div data-ARCKHÉ-check="{qid}" data-check-definition="{e(json.dumps(check,ensure_ascii=False),quote=True)}"><p>{e(check["q"])}</p>'+''.join(f'<button data-ARCKHÉ-check-option="{i}">{e(option)}</button>' for i,option in enumerate(check['options']))+'<p data-ARCKHÉ-check-feedback aria-live="polite"></p></div></section>'
 
-    body+='<section class="card"><h2>Prática e continuidade</h2><p><a href="../../materiais/index.html">Abrir os laboratórios e gabaritos</a> · <a href="https://linnoff88-dev.github.io/arckhe-/app/">Laboratório visual do projeto</a></p>'
+    body+='<section class="card"><h2>Prática e continuidade</h2><p><a href="../../materiais/index.html">Abrir os laboratórios e gabaritos</a> · <a href="https://linnoff88-dev.github.io/arckhe-jev-curso/arckhe-/app/">Laboratório visual do projeto</a></p>'
     if m['number']>=9:body+='<pre><code># No repositório jev: demonstraçêo offline, sem API\npython3 -m pacotes.executar reunioes\npython3 -m pacotes.qualidade reunioes</code></pre><p>Estas saídas usam uma fixture fictícia. Para testar seus dados, use o roteiro de referência humana e o modo real explicitamente.</p>'
     body+='</section><div class="actions">'
     if m['number']>1:body+=f'<a href="../../{path(modules[m["number"]-2])}">← Módulo anterior</a>'
