@@ -37,4 +37,4 @@ The materials received for analysis are not integrated into the repository. Educ
 
 ## Pending decision for HTML
 
-The user must choose **formato-curso-v5** (audience 40+ non-expert, ARCKHÉ.PRO) or **formato-curso-v2** (dark âmbar and learning layer). This does not block this plan. Before conversion, read the chosen skill and run the real navigation and learning checks it requires.
+The user must choose **formato-curso-v5** (audience 40+ non-expert, ARCKHÉ AI) or **formato-curso-v2** (dark âmbar and learning layer). This does not block this plan. Before conversion, read the chosen skill and run the real navigation and learning checks it requires.

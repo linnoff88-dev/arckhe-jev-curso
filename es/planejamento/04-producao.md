@@ -37,4 +37,4 @@ Los materiales recibidos para análisis no integran el repositorio. Los ejemplos
 
 ## Decisión pendiente para HTML
 
-El usuario deberá elegir **formato-curso-v5** (público 40+ legos, ARCKHÉ.PRO) o **formato-curso-v2** (dark âmbar y capa de aprendizaje). Esto no bloquea este plan. Antes de la conversión, leer la skill elegida y ejecutar las verificaciones reales de navegación y aprendizaje que ella exija.
+El usuario deberá elegir **formato-curso-v5** (público 40+ legos, ARCKHÉ AI) o **formato-curso-v2** (dark âmbar y capa de aprendizaje). Esto no bloquea este plan. Antes de la conversión, leer la skill elegida y ejecutar las verificaciones reales de navegación y aprendizaje que ella exija.

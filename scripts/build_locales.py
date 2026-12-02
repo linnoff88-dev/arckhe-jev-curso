@@ -17,7 +17,7 @@ def unit(s,setter,markup=False,markdown=False):
  v=re.sub(r'https?://[^\s<>]+|\b(?:CLAUDE|AGENTS|README)\.md\b',mask,v)
  v=html.unescape(v) if markup else v
  if not re.search(r'[A-Za-zÀ-ÿ]',re.sub(r'⟪P\d+⟫','',v)):return
- if v in ['ARCKHÉ AI','ARCKHÉ.PRO','ARCKHÉ','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
+ if v in ['ARCKHÉ AI','ARCKHÉ AI','ARCKHÉ','Laya','Jev','TypeSafe','Python','JSON','HTML','API','GitHub','Claude','Codex']:return
  k=key(v);CAT[k]=v
  def apply(value):
   if markup:value=html.escape(html.unescape(value),quote=False)

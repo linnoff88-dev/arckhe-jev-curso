@@ -37,4 +37,4 @@ Os materiais recebidos para análise nêo integram o repositório. Exemplos did�
 
 ## Decisêo pendente para HTML
 
-O usuário deverá escolher **formato-curso-v5** (público 40+ leigo, ARCKHÉ.PRO) ou **formato-curso-v2** (dark âmbar e camada de aprendizagem). Isso nêo bloqueia este plano. Antes da conversêo, ler a skill escolhida e executar as verificações reais de navegaçêo e aprendizagem que ela exigir.
+O usuário deverá escolher **formato-curso-v5** (público 40+ leigo, ARCKHÉ AI) ou **formato-curso-v2** (dark âmbar e camada de aprendizagem). Isso nêo bloqueia este plano. Antes da conversêo, ler a skill escolhida e executar as verificações reais de navegaçêo e aprendizagem que ela exigir.
