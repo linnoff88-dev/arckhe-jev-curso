@@ -69,4 +69,4 @@ Define, con referencia humana independiente:
 
 Para Codex y Claude Code, la skill `jev-decidir` consulta al cliente como herramienta. En OpenPCBot v3, `/jev observar` usa la pasarela propia y solo compara sugerencias; `/ajuda jev` explica el recurso. Los paquetes de notas y reuniones aún no son comandos nativos nuevos del bot.
 
-[Instrucciones completas de integración y formato de referencia](https://github.com/linnoff88-dev/jev/blob/main/docs/11-fluxos-praticos.md) · [Paquetes](https://github.com/linnoff88-dev/jev/tree/main/pacotes) · [Volver al curso](../README.md).
+[Instrucciones completas de integración y formato de referencia](https://github.com/linnoff88-dev/arckhe-jev//blob/main/docs/11-fluxos-praticos.md) · [Paquetes](https://github.com/linnoff88-dev/arckhe-jev//tree/main/pacotes) · [Volver al curso](../README.md).

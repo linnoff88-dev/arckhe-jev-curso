@@ -6,7 +6,7 @@
 
 [Abrir o curso HTML v2](https://linnoff88-dev.github.io/arckhe-jev-curso/). Progresso, dúvidas, anotações, aparência, exercícios e roteiro pessoal com exportação local. As aulas também continuam disponíveis em Markdown. Nenhum dado recebido para análise é publicado.
 
-[Aplicação e guia](https://linnoff88-dev.github.io/arckhe-jev-curso/guia/) · [Laboratório de 20 casos](https://linnoff88-dev.github.io/arckhe-jev-curso/jev/app/)
+[Aplicação e guia](https://linnoff88-dev.github.io/arckhe-jev-curso/) · [Laboratório de 20 casos](https://linnoff88-dev.github.io/arckhe-jev-curso/)
 
 ## Comece por aqui
 
@@ -58,7 +58,7 @@ Leia a situação, resolva o exercício antes de abrir a resposta e anote onde f
 
 Curso educacional independente. Casos clínicos, jurídicos e financeiros são fictícios e supervisionados. Não há diagnóstico, aprovação contratual ou transação automática. A tarifa usada nos exercícios foi consultada em 18/09/2026; confira atualizações na [documentação TypeSafe](https://docs.typesafe.ai/models).
 
-[Exageros e dúvidas — análise técnica](https://github.com/linnoff88-dev/jev/blob/main/docs/07-exageros-e-duvidas.md) · [Modelos, preços e limites oficiais](https://docs.typesafe.ai/models) · [Experimentos reproduzíveis](https://github.com/linnoff88-dev/jev/blob/main/docs/08-experimentos.md)
+[Exageros e dúvidas — análise técnica](https://github.com/linnoff88-dev/arckhe-jev//blob/main/docs/07-exageros-e-duvidas.md) · [Modelos, preços e limites oficiais](https://docs.typesafe.ai/models) · [Experimentos reproduzíveis](https://github.com/linnoff88-dev/arckhe-jev//blob/main/docs/08-experimentos.md)
 
 ## Manutenção
 
